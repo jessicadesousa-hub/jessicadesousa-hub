@@ -11,5 +11,5 @@
   - ☕ Java Programming
   - 🗄️ Databases & SQL
 - 💡 Passionate about problem-solving and clean code.
-- 📚 Training and certifications via [@cursoemvideo](https://github.com) ([@gustavoguanabara](https://github.com)) and Santander Open Academy.
+- 📚 Training and certifications via [@cursoemvideo](https://github.com) ([@gustavoguanabara](https://github.com)) and [Santander Open Academy](https://www.santanderopenacademy.com/en/index.html).
 
